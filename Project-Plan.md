@@ -1,1 +1,12 @@
-aaa
+# AIM
+
+
+
+
+# PROCEDURE & methods
+
+
+# CHECKPOINTS
+
+
+# DATA ORGANIZATION
