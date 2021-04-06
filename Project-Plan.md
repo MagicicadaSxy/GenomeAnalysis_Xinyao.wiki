@@ -1,12 +1,29 @@
-# AIM
+### AIM
+
+Try to achieve the procedures and results from the paper named <**Transcriptomic and epigenomic characterization of the developing bat wing**> and use data to characterize the genetic differences that underlie divergence in bat forelimb and hindlimb development.
 
 
+### STEP WITH SOFTWARES 
+
+deadline | step | software | time | cores
+-------- | ------- | -------- | -------- | -------- 
+4-14 | DNA & RNA Preprocessing: Trimming | Trimmomatic | ~1-10 min per file | 2
+4-16 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | -
+4-20 | DNA Assembly | SOAPdenovo | ~1.5h | 2
+4-20 | Assembly quality assessment | MUMmerplot | < 5min | 1
+4-20 | Assembly quality assessment | BCFtools | ~1h | 1
+4-24 | RNA Assembly | Trinity | ~1.5h | 2
+4-24 | Assembly quality assessment | MUMmerplot | < 5min | 1
+4-24 | Assembly quality assessment | BCFtools | ~1h | 1
+4-28 | Annotation | Maker2 | - | -
+5-2 | Mapping (GWS) | BWA | ~ 1.5h | 2
+5-4 | Mapping(CHIP) | BWA | ~ 1-2min per file | 2
+5-8 | Differential Expression | Deseq2(R) | - | -
+5-12 | GO term analysis(optional) | - | - | -
+ 
+
+### FLOW CHART
+
+![](file:///E:/MASTER/courses/S2-P2/genome%20analysis/project/Flow%20Chart.png)
 
 
-# PROCEDURE & methods
-
-
-# CHECKPOINTS
-
-
-# DATA ORGANIZATION
