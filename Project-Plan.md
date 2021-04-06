@@ -24,6 +24,6 @@ deadline | step | software | time | cores
 
 ### FLOW CHART
 
-![](file:///E:/MASTER/courses/S2-P2/genome%20analysis/project/Flow%20Chart.png)
+![Flow Chart](https://user-images.githubusercontent.com/51233265/113675996-3c9ef300-96bc-11eb-9194-6a742281586b.png)
 
 
