@@ -5,21 +5,21 @@ Try to achieve the procedures and results from the paper named <**Transcriptomic
 
 ### STEP WITH SOFTWARES 
 
-deadline | step | software | time | cores
+deadline | step | software | time | cores | status
 -------- | ------- | -------- | -------- | -------- 
-4-14 | DNA & RNA Preprocessing: Trimming | Trimmomatic | ~1-10 min per file | 2
-4-16 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | -
-4-20 | DNA Assembly | SOAPdenovo | ~1.5h | 2
-4-20 | Assembly quality assessment | MUMmerplot | < 5min | 1
-4-20 | Assembly quality assessment | BCFtools | ~1h | 1
-4-24 | RNA Assembly | Trinity | ~1.5h | 2
-4-24 | Assembly quality assessment | MUMmerplot | < 5min | 1
-4-24 | Assembly quality assessment | BCFtools | ~1h | 1
-4-28 | Annotation | Maker2 | - | -
-5-2 | Mapping (GWS) | BWA | ~ 1.5h | 2
-5-4 | Mapping(CHIP) | BWA | ~ 1-2min per file | 2
-5-8 | Differential Expression | Deseq2(R) | - | -
-5-12 | GO term analysis(optional) | - | - | -
+4-14 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
+4-14 | DNA & RNA Preprocessing: Trimming | Trimmomatic | ~1-10 min per file | 2 | Completed
+4-16 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
+4-20 | DNA Assembly | SOAPdenovo | ~1.5h | 2 | Incompleted
+4-20 | Assembly quality assessment | MUMmerplot | < 5min | 1 | Incompleted
+4-20 | Assembly quality assessment | BCFtools | ~1h | 1 | Incompleted
+4-24 | RNA Assembly | Trinity | ~1.5h | 2 | Incompleted
+4-24 | Assembly quality assessment | MUMmerplot | < 5min | 1 | Incompleted
+4-24 | Assembly quality assessment | BCFtools | ~1h | 1 | Incompleted
+4-28 | Annotation | BRAKER | - | - | Incompleted
+5-2 | Mapping | STAR | - | - | Incompleted
+5-8 | Differential Expression | Deseq2(R) | - | - | Incompleted
+5-12 | GO term analysis(optional) | - | - | - | Incompleted
  
 
 ### FLOW CHART
