@@ -6,7 +6,7 @@ Try to achieve the procedures and results from the paper named <**Transcriptomic
 ### STEP WITH SOFTWARES 
 
 deadline | step | software | time | cores | status
--------- | ------- | -------- | -------- | -------- 
+-------- | ------- | -------- | -------- | -------- | --------
 4-14 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
 4-14 | DNA & RNA Preprocessing: Trimming | Trimmomatic | ~1-10 min per file | 2 | Completed
 4-16 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
