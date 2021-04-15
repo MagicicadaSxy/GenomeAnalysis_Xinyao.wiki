@@ -10,7 +10,7 @@ deadline | step | software | time | cores | status
 4-10 | RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
 4-10 | RNA Preprocessing: Trimming | Trimmomatic | ~1-10 min per file | 2 | Completed
 4-10 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
-4-14 | DNA Assembly | SOAPdenovo | ~1.5h | 2 | Completed
+4-14 | DNA Assembly | SOAPdenovo | ~1h | 12 | Completed
 4-14 | Assembly quality assessment | MUMmerplot | < 5min | 1 | Incompleted
 4-15 | Assembly quality assessment | Quast | - | - | Incompleted
 4-24 | RNA Assembly | Trinity | ~1.5h | 2 | Incompleted
