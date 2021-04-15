@@ -7,8 +7,8 @@ Try to achieve the procedures and results from the paper named <**Transcriptomic
 
 deadline | step | software | time | cores | status
 -------- | ------- | -------- | -------- | -------- | --------
-4-10 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
-4-10 | DNA & RNA Preprocessing: Trimming | Trimmomatic | ~1-10 min per file | 2 | Completed
+4-10 | RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
+4-10 | RNA Preprocessing: Trimming | Trimmomatic | ~1-10 min per file | 2 | Completed
 4-10 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
 4-14 | DNA Assembly | SOAPdenovo | ~1.5h | 2 | Completed
 4-14 | Assembly quality assessment | MUMmerplot | < 5min | 1 | Incompleted
