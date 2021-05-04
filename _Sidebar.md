@@ -13,5 +13,9 @@
   * [3.1  Quality Control](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.1-Quality-Control)
 
   * [3.2  Assembly Quality](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality)
+    
+    * [3.2.1 Quast](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality#quast)
+
+    * [3.2.2 Mummerplot](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality#mummerplot)
 
 * [4. Discussion](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Discussion)
