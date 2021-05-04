@@ -12,4 +12,6 @@
 
   * [3.1  Quality Control](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.1-Quality-Control)
 
+  * [3.2  Assembly Quality](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality)
+
 * [4. Discussion](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Discussion)
