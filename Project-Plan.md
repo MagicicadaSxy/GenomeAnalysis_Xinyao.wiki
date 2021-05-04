@@ -12,13 +12,13 @@ deadline | step | software | time | cores | status
 4-10 | DNA & RNA Preprocessing: QC | FastQC | 1~10 min | - | Completed
 4-14 | DNA Assembly | SOAPdenovo | ~1h | 12 | Completed
 4-14 | Assembly quality assessment | MUMmerplot | < 5min | 1 | Completed
-4-15 | Assembly quality assessment | Quast | - | - | Incompleted
+4-15 | Assembly quality assessment | Quast | - | - | Completed
 4-24 | RNA Assembly | Trinity | ~1.5h | 2 | Incompleted
 4-24 | Assembly quality assessment | MUMmerplot | < 5min | 1 | Incompleted
 4-24 | Assembly quality assessment | Quast | - | - | Incompleted
 4-30 | Soft repeatMasKer | repeatmasker | 12h | 2 | Completed
 5-1 | Hard repeatMaster | repeatmasker | 12 | 2 | Completed
-5-3 | Mapping | STAR | - | - | Incompleted
+5-3 | Mapping | STAR | - | - | Completed
 5-6 | Annotation | BRAKER | - | - | Incompleted
 5-8 | Functional Annotation | eggNOGmapper | - | - | Incompleted
 5-10 | Differential Expression | Deseq2(R) | - | - | Incompleted
