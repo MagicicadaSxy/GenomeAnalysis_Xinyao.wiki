@@ -4,7 +4,7 @@
 
 * [1. Overview](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/1.-Overview)
 
-  * [1.1](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/1.-Overview#1.1)
+  * [1.1  Aim](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/1.-Overview#1.1)
 
 * [2. Methods](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/2.-Methods)
 
