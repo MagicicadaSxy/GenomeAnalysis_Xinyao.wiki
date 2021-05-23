@@ -23,3 +23,5 @@
     * [3.2.2 Mummerplot](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality#mummerplot)
 
 * [4. Discussion](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Discussion)
+
+* [5. The Q&A of Manual]()
