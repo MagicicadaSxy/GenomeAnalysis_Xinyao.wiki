@@ -19,10 +19,10 @@ deadline | step | software | time | cores | status
 4-30 | Soft repeatMasKer | repeatmasker | 12h | 2 | Completed
 5-1 | Hard repeatMaster | repeatmasker | 12 | 2 | Completed
 5-3 | Mapping | STAR | - | - | Completed
-5-6 | Annotation | BRAKER | - | - | Incompleted
-5-8 | Functional Annotation | eggNOGmapper | - | - | Incompleted
-5-10 | Differential Expression | Deseq2(R) | - | - | Incompleted
-5-12 | GO term analysis(optional) | - | - | - | Incompleted
+5-6 | Annotation | BRAKER | - | - | Completed
+5-8 | Functional Annotation | eggNOGmapper | - | - | Completed
+5-10 | Differential Expression | Deseq2(R) | - | - | Completed
+5-12 | GO term analysis(optional) | - | - | - | Failed
  
 
 ### FLOW CHART
