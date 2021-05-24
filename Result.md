@@ -134,15 +134,15 @@ The expression of all genes in six different samples
 The heatmap of the distance matrix
 
 ![PCA](https://user-images.githubusercontent.com/51233265/119333596-53a89d00-bc8a-11eb-9f54-7fd538c93363.png)  
-The result of PCA, which shows that PC1 explains 87% of the data variation, PC2 explains 11% of the variation, PC1 shows the difference in forlimb, and PC2 shows the difference in the time dimension.
+The result of PCA, which shows that PC1 explains 87% of the data variation, PC2 explains 11% of the variation, PC1 shows the difference in forelimb, and PC2 shows the difference in the time dimension.
 
 Finally, I got genes between different Control situations. The screening criterion is padj<0.05, and the absolute value of log2FoldChange is greater than 1.5 or less than 2/3  
 
 Group  | Gene
 ----- | ----- 
-Forelimb vs Hindlimb | SMAD5; TGFBI; FBXL21; PITX1; PCBD2; LOC107525383; SEC24A; JADE2; UBE2B; PPP2CA; LOC107525399; FSTL4; ZCCHC10  
-cs15 vs cs16 | LOC107525399; SOWAHA  
-cs15 vs cs17 | FBXL21; LOC107525377; CATSPER3; PCBD2; DDX46; SEC24A; SAR1B; UBE2B; VDAC1; FSTL4; ZCCHC10; AFF4; SHROOM1  
+Forelimb vs Hindlimb | SMAD5; FBXL21; PITX1; PCBD2; LOC107525383; SEC24A; JADE2; UBE2B; PPP2CA; FSTL4; ZCCHC10  
+cs15 vs cs16 | LOC107525399
+cs15 vs cs17 | LOC107525377; CATSPER3; SAR1B; UBE2B; VDAC1; FSTL4; ZCCHC10; AFF4
 
 
 ## 3.4  GO & KEGG
