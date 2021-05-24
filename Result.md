@@ -136,7 +136,7 @@ The heatmap of the distance matrix
 ![PCA](https://user-images.githubusercontent.com/51233265/119333596-53a89d00-bc8a-11eb-9f54-7fd538c93363.png)  
 The result of PCA, which shows that PC1 explains 87% of the data variation, PC2 explains 11% of the variation, PC1 shows the difference in forlimb, and PC2 shows the difference in the time dimension.
 
-Finally, I got genes between different Control situations.
+Finally, I got genes between different Control situations. The screening criterion is padj<0.05, and the absolute value of log2FoldChange is greater than 1.5 or less than 2/3  
 
 Group  | Gene
 ----- | ----- 
