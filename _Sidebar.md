@@ -24,8 +24,6 @@
     * [3.2.1 Quast](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality#quast)
     * [3.2.2 Mummerplot](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality#mummerplot)
   * [3.3  Differential Expression]
-    * [3.3.1 Read Count]
-    * [3.3.2 Differential Expression Analysis]
   * [3.4  GO & KEGG]
 
 * [4. Discussion](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Discussion)
