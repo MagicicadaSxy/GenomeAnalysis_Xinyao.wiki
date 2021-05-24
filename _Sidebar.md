@@ -29,4 +29,3 @@
 * [4. Discussion](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Discussion)
 
 * [5. The Q&A of Manual](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/The-Q&A-of-Manual)
-  * [5.1 FastQC]()
