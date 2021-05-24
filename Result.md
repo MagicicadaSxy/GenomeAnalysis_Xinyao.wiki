@@ -1,6 +1,8 @@
 ## 3.1  Quality Control
 
- All QC results are [here](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/tree/main/Results/1_preprocessing)
+ All QC results are [here](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/tree/main/Results/1_preprocessing), The quality of all sequence files is qualified. The figure below is an example.  
+![`V_O$VW6`}JRM DN(YD~`V3](https://user-images.githubusercontent.com/51233265/119379475-d009a300-bcbf-11eb-953e-fb74e873f768.png)
+
 
 ## 3.2  Assembly Quality
 
