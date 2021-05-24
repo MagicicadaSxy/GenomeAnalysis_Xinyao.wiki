@@ -19,12 +19,12 @@
   * [2.10 GO & KEGG](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/2.-Methods#210-go--kegg)
 
 * [3. Results](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Result)
-  * [3.1  Quality Control](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.1-Quality-Control)     
-  * [3.2  Assembly Quality]
-    * [3.2.1 Quast](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality#quast)
-    * [3.2.2 Mummerplot](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/3.2-Assembly-Quality#mummerplot)
-  * [3.3  Differential Expression]
-  * [3.4  GO & KEGG]
+  * [3.1  Quality Control](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Result#31--quality-control)     
+  * [3.2  Assembly Quality](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Result#32--assembly-quality)
+    * [3.2.1 Quast](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Result#321--quast)
+    * [3.2.2 Mummerplot](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Result#322--mummerplot)
+  * [3.3  Differential Expression](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Result#33--differential-expression)
+  * [3.4  GO & KEGG](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Result#34--go--kegg)
 
 * [4. Discussion](https://github.com/MagicicadaSxy/GenomeAnalysis_Xinyao/wiki/Discussion)
 
